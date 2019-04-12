@@ -1,9 +1,11 @@
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow_Parameters.PNG|alt=ProLibrary]]
 
-## Test
+## Add Parameter
 
 Test
 
-## Test2
+## Remove Parameter
 
-Test
+## Types
+
+## Default Value
