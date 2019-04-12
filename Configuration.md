@@ -6,3 +6,16 @@ And then the **Inspector** will show the configuration window. Here, you will im
 
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow.PNG|alt=Configuration Window]]
 
+## Adding Events
+
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/EventManager_AddEvent.gif|alt=Add Event]]
+
+## Removing Events
+
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/EventManager_RemoveEvent.gif|alt=Remove Event]]
+
+## Saving Changes
+
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/EventManager_SaveChanges.gif|alt=Saving Changes]]
+
+
