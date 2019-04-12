@@ -1,7 +1,7 @@
 ![alt=EventManager](https://github.com/kgazcurra/EventManagerWiki/blob/master/sidebar_brightlogo.png)
 * [Home](https://github.com/kgazcurra/EventManagerWiki/wiki)
 * [Configuration](https://github.com/kgazcurra/EventManagerWiki/wiki/Configuration)
-  * [Parameters](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
+  * [Parameters](https://github.com/kgazcurra/EventManagerWiki/wiki/Parameters)
 * [Scripting](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
   * [Triggering a DefinedEvent](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
   * [Subscribing to a DefinedEvent](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
