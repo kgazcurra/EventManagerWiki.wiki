@@ -6,4 +6,3 @@ And then the Inspector will show the configuration window. Here, you will immedi
 
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow.png|alt=Configuration Window]]
 
-## Test
