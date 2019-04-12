@@ -1,4 +1,4 @@
-![alt=ProLibrary](https://github.com/kgazcurra/ProLibraryWiki/blob/master/ProLibrary_logo_bright.png)
+![alt=ProLibrary](https://github.com/kgazcurra/EventManagerWiki/blob/master/sidebar_brightlogo.png)
 * [Home](https://github.com/kgazcurra/ProLibraryWiki/wiki)
 * [Configuration](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures)
   * [Add, Remove & Save Events](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
