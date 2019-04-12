@@ -1,7 +1,6 @@
 ![alt=EventManager](https://github.com/kgazcurra/EventManagerWiki/blob/master/sidebar_brightlogo.png)
 * [Home](https://github.com/kgazcurra/EventManagerWiki/wiki)
-* [Configuration](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures)
-  * [Add, Remove & Save](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
+* [Configuration](https://github.com/kgazcurra/EventManagerWiki/wiki/Configuration)
   * [Parameters](https://github.com/kgazcurra/ProLibraryWiki/wiki/IPoolObject)
 * [Scripting](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
   * [Triggering a DefinedEvent](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
