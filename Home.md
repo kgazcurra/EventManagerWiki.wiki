@@ -1,5 +1,13 @@
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/bright_logo.png|alt=ProLibrary]]
 
+EventManager is a tool that helps to ensure communication between the elements on your game logic. In other words, it makes it easier to notify key events to your GameObjects. 
+
+For example, when the game is over, you want to notify every enemy to stop attacking the player. With EventManager, you can simply trigger the event "OnGameOver" and every element in the game that is subscribed to this event (in this case, the enemies) will be notified of such event and react accordingly.
+
+EventManager isn't just a library of code that provides the functions to do this, but also provides an easy-to-use user interface to configure such events.
+
+-------
+
 ProLibrary is a collection of scripts including [Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions), common [Data Structures](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures), [Pathfinding algorithms](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding), [Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers) and [Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities) that were designed to make your work _easier_ and _faster_.
 
 ## Getting Started
