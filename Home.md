@@ -4,8 +4,6 @@
 
 For example, when the game is over, you want to notify every enemy to stop attacking the player. With EventManager, you can simply **trigger the event** "OnGameOver" and **every element in the game that is subscribed** to this event (in this case, the enemies) **will be notified** of such event and react accordingly.
 
-EventManager isn't just a library of code that provides the functions to do this, but also **provides an easy-to-use user interface to configure such events**.
-
 ## Getting Started
 Just after purchasing ProLibrary in the Asset Store you should be prompted to download and import the Asset and then the following dialog will appear:
 
