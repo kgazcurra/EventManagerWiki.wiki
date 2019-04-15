@@ -6,13 +6,15 @@ The event parameters are **pieces of information that can be** (optionally) **se
 
 There are many types of parameters.
 
-Booleanb
+Boolean
 Int
 Float
 String
-### GameObject
+
+#### GameObject
 For this type of parameter, the default value cannot be set. It will always be **null** as default.
-### Custom
+
+#### Custom
 For this type of parameter, the default value cannot be set. It will always be **null** as default.
 
 ## Add Parameter
