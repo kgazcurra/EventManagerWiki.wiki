@@ -12,10 +12,12 @@ Float
 String
 
 #### GameObject
-For this type of parameter, the default value cannot be set. It will always be **null** as default.
+For this type of parameter, the **default value** cannot be set. It will always be **null** as default.
 
 #### Custom
-For this type of parameter, the default value cannot be set. It will always be **null** as default.
+Custom parameters refer to every other possible type: Quaternions, Vector3, Vector2, or a class type you made on your own. For this to work, **when you receive the parameter you have to cast it to whatever type it is**. In the section "LINK" you will find examples on how to receive this parameter type.
+
+For this type of parameter, the **default value** cannot be set. It will always be **null** as default.
 
 ## Add Parameter
 
