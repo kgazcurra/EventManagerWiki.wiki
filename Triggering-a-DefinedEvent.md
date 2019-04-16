@@ -2,7 +2,7 @@ In this tutorial, we're going to trigger the event **"MyEvent"** defined here:
 
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow_Parameters.PNG|alt=Parameters]]
 
-Now, to trigger this event we simply type:
+To trigger this event we simply type:
 
 ```c#
 new DefinedEvent("MyEvent").Trigger();
@@ -21,7 +21,11 @@ new DefinedEvent("MyEvent").SetBoolParameter("BoolParam", true)
                            .Trigger();
 ```
 
-Test
+As we see above, we set the 3 parameters of type Bool, Int and String, but we also have Float, GameObject and Custom types. To set those, we can use the following methods:
+
+*Float
+*GameObject
+*Custom
 
 ## Test
 
