@@ -3,7 +3,7 @@
 * [Configuration](https://github.com/kgazcurra/EventManagerWiki/wiki/Configuration)
   * [Parameters](https://github.com/kgazcurra/EventManagerWiki/wiki/Parameters)
 * [Scripting](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
-  * [Triggering a DefinedEvent](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
+  * [Triggering a DefinedEvent](https://github.com/kgazcurra/EventManagerWiki/wiki/Triggering-a-Defined-Event)
   * [Subscribing to a DefinedEvent](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
   * [Triggering/Subscribing to Old Events](https://github.com/kgazcurra/ProLibraryWiki/wiki/PoolManager)
 * [Example Project](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding)
