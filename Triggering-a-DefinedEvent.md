@@ -23,9 +23,21 @@ new DefinedEvent("MyEvent").SetBoolParameter("BoolParam", true)
 
 As we see above, we set the 3 parameters of type Bool, Int and String, but we also have Float, GameObject and Custom types. To set those, we can use the following methods:
 
-* Float
+* Float:
+```c#
+new DefinedEvent("MyEvent").SetFloatParameter("FloatParam", 4f)
+                           .Trigger();
+```
 * GameObject
+```c#
+new DefinedEvent("MyEvent").SetGameObjectParameter("GameObjectParam", gameObject)
+                           .Trigger();
+```
 * Custom
+```c#
+new DefinedEvent("MyEvent").SetCustomParameter("CustomParam", new Quaternion())
+                           .Trigger();
+```
 
 ## Test
 
