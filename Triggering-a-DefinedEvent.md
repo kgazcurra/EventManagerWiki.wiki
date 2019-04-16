@@ -38,7 +38,3 @@ new DefinedEvent("MyEvent").SetGameObjectParameter("GameObjectParam", gameObject
 new DefinedEvent("MyEvent").SetCustomParameter("CustomParam", new Quaternion())
                            .Trigger();
 ```
-
-## Test
-
-Test
