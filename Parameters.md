@@ -1,20 +1,17 @@
 The event parameters are **pieces of information that can be** (optionally) **sent when triggering an event**.
 
+Each parameter has a **name** to access to it, a **type** to determine the value type that it carries and a **default value** that dictates the value that the Parameter will carry in case it is not given any value when the event is triggered.
+
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow_Parameters.PNG|alt=Parameters]]
 
 ## Types
 
-There are many types of parameters.
+There are many types of parameters: _Boolean_, _Int_, _Float_, _String_, _GameObject_ and _Custom_.
 
-Boolean
-Int
-Float
-String
-
-#### GameObject
+### GameObject
 For this type of parameter, the **default value** cannot be set. It will always be **null** as default.
 
-#### Custom
+### Custom
 Custom parameters refer to every other possible type: Quaternions, Vector3, Vector2, or a class type you made on your own. For this to work, **when you receive the parameter you have to cast it to whatever type it is**. In the section "LINK" you will find examples on how to receive this parameter type.
 
 For this type of parameter, the **default value** cannot be set. It will always be **null** as default.
@@ -30,5 +27,3 @@ Adding a Parameter is as simple as it is to add an event. Just unfold your event
 To remove a Parameter, you have to first unfold the Event, unfold the "Parameters" and press the "-" button at the right side of the Parameter's name you want to remove.
 
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/EventManager_RemoveParam.gif|alt=Removing Parameters]]
-
-## Default Value
