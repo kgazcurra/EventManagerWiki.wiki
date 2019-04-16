@@ -2,7 +2,13 @@ In this tutorial, we're going to trigger the event **"MyEvent"** defined here:
 
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow_Parameters.PNG|alt=Parameters]]
 
-To trigger this event we simply type:
+First, we need to import the namespace:
+
+```c#
+using KennethDevelops.Events;
+```
+
+And now, to trigger this event we simply type:
 
 ```c#
 new DefinedEvent("MyEvent").Trigger();
