@@ -32,35 +32,49 @@ To get the parameters from the recently thrown event, depending on the type:
 ### Boolean
 
 ```c#
-var myParam = definedEvent.GetBoolParameter("myParameterName");
+bool myParam = definedEvent.GetBoolParameter("myParameterName");
 ```
 
 ### Int
 
 ```c#
-var myParam = definedEvent.GetIntParameter("myParameterName");
+int myParam = definedEvent.GetIntParameter("myParameterName");
 ```
 
 ### Float
 
 ```c#
-var myParam = definedEvent.GetFloatParameter("myParameterName");
+float myParam = definedEvent.GetFloatParameter("myParameterName");
 ```
 
 ### String
 
 ```c#
-var myParam = definedEvent.GetStringParameter("myParameterName");
+string myParam = definedEvent.GetStringParameter("myParameterName");
 ```
 
 ### GameObject
 
 ```c#
-var myParam = definedEvent.GetGameObjectParameter("myParameterName");
+GameObject myParam = definedEvent.GetGameObjectParameter("myParameterName");
 ```
 
 ### Custom
 
+We have two ways of getting a Custom Parameter. The first, to get it as an _object_:
+
 ```c#
-var myParam = definedEvent.GetCustomParameter("myParameterName");
+object myParam = definedEvent.GetCustomParameter("myParameterName");
+```
+
+Or to specify the type:
+
+```c#
+T myParam = definedEvent.GetCustomParameter<T>("myParameterName");
+```
+
+In the example above, T is the type of our Parameter. Let's see another example, this time with Quaternion:
+
+```c#
+Quaternion myParam = definedEvent.GetCustomParameter<Quaternion>("myParameterName");
 ```
