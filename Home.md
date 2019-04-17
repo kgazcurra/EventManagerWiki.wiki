@@ -25,7 +25,7 @@ If you have encountered any issues with the product please fill this form: https
 
 Or you can contact me at kennethdevelops+support@gmail.com
 
-Please be kind enough to explain the issue as best as you can. Images, gifs and/or video will also be appreciated if you think it could help to understand the problem.
+Please be kind enough to **explain the issue as best as you can**. **Images**, **gifs** and/or **video** will also be appreciated if you think it could help understand the problem.
 
 For any other comment on this wiki or the product itself, feedback or any other kind of suggestions you may have, you can fill this form: https://goo.gl/forms/Bltw82mtyn6pDobf1
 
@@ -34,8 +34,3 @@ Or you can contact me at kennethdevelops+contact@gmail.com
 ## See Also
 
 * [Unity User Manual - Using the Asset Store](https://docs.unity3d.com/Manual/AssetStore.html)
-* [ProLibrary - Extensions](https://github.com/kgazcurra/ProLibraryWiki/wiki/Extensions)
-* [ProLibrary - Data Structures](https://github.com/kgazcurra/ProLibraryWiki/wiki/Data-Structures)
-* [ProLibrary - Pathfinding](https://github.com/kgazcurra/ProLibraryWiki/wiki/Pathfinding)
-* [ProLibrary - Managers](https://github.com/kgazcurra/ProLibraryWiki/wiki/Managers)
-* [ProLibrary - Utilities](https://github.com/kgazcurra/ProLibraryWiki/wiki/Utilities)
