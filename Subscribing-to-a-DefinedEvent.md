@@ -87,7 +87,7 @@ To unsubscribe to a Event, you simply type:
 EventManager.UnsubscribeToEvent("eventId", OnEvent);
 ```
 
-The first string being the **event's ID** or event's name, and the second being the **Callback **(the method that you previously subscribed to this event).
+The first string being the **event's ID** or event's name, and the second being the **Callback**(the method that you previously subscribed to this event).
 
 For the example case we gave at the beginning of this page, it would be:
 
