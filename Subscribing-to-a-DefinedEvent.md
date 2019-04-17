@@ -12,10 +12,10 @@ To subscribe to this event, we simply type:
 
 ```c#
 void Start(){
-    EventManager.SubscribeToEvent("MyDefinedEvent", OnMyDefinedEvent);
+    EventManager.SubscribeToEvent("MyEvent", OnMyEvent);
 }
 
-private void OnMyDefinedEvent(DefinedEvent definedEvent){
+private void OnMyEvent(DefinedEvent definedEvent){
 
 }
 ```
@@ -88,3 +88,9 @@ EventManager.UnsubscribeToEvent("eventId", OnEvent);
 ```
 
 The first string being the **event's ID** or event's name, and the second being the **Callback **(the method that you previously subscribed to this event).
+
+For the example case we gave at the beginning of this page, it would be:
+
+```c#
+EventManager.UnsubscribeToEvent("MyEvent", OnMyEvent);
+```
