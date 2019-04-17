@@ -1,3 +1,13 @@
+To start using the EventManager, first you have to **configure your events**. To do that, you can go to **KennethDevelops->EventManager Config**
+
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/OpenConfig.PNG|alt=Open Configuration Window]]
+
+And then the **Inspector** will show the configuration window. Here, you will immediately see all your **configured events**.
+
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow.PNG|alt=Configuration Window]]
+
+## Getting Started
+
 The event parameters are **pieces of information that can be** (optionally) **sent when triggering an event**.
 
 Each parameter has a **name** to access to it, a **type** to determine the value type that it carries and a **default value** that dictates the value that the Parameter will carry in case it is not given any value when the event is triggered.
