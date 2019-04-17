@@ -12,7 +12,7 @@ To subscribe to this event, we simply type:
 
 ```c#
 void Start(){
-    EventManager.SubscribeToDefinedEvent("MyDefinedEvent", OnMyDefinedEvent);
+    EventManager.SubscribeToEvent("MyDefinedEvent", OnMyDefinedEvent);
 }
 
 private void OnMyDefinedEvent(DefinedEvent definedEvent){
@@ -20,7 +20,7 @@ private void OnMyDefinedEvent(DefinedEvent definedEvent){
 }
 ```
 
-As we can see, we called the method **SubscribeToDefinedEvent** of the static class EventManager, passed the **eventId** and then the method that will be executed when our event is triggered.
+As we can see, we called the method **SubscribeToEvent** of the static class EventManager, passed the **eventId** and then the method that will be executed when our event is triggered.
 
 Pay attention to the method. It is important that we **return nothing** (void) and we receive a **DefinedEvent** object, because that is how we get all the [Parameters](https://github.com/kgazcurra/EventManagerWiki/wiki/Parameters) that were sent to us.
 
@@ -78,3 +78,13 @@ In the example above, T is the type of our [Parameter](https://github.com/kgazcu
 ```c#
 Quaternion myParam = definedEvent.GetCustomParameter<Quaternion>("myParameterName");
 ```
+
+## Unsubscribe to DefinedEvent
+
+To unsubscribe to a Event, you simply type:
+
+```c#
+EventManager.UnsubscribeToEvent("eventId", OnEvent);
+```
+
+The first string being the **event's ID** or event's name, and the second being the **Callback **(the method that you previously subscribed to this event).
