@@ -4,5 +4,5 @@
   * [Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Events)
   * [Parameters](https://github.com/kgazcurra/EventManagerWiki/wiki/Parameters)
 * Scripting
-  * [Triggering a DefinedEvent](https://github.com/kgazcurra/EventManagerWiki/wiki/Triggering-a-DefinedEvent)
-  * [Subscribing to a DefinedEvent](https://github.com/kgazcurra/EventManagerWiki/wiki/Subscribing-to-a-DefinedEvent)
+  * [Triggering Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Triggering-a-DefinedEvent)
+  * [Subscribing/Unsubscribing to Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Subscribing-to-a-DefinedEvent)
