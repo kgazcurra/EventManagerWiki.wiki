@@ -81,7 +81,7 @@ Quaternion myParam = definedEvent.GetCustomParameter<Quaternion>("myParameterNam
 
 ## Unsubscribe to DefinedEvent
 
-To unsubscribe to a Event, you simply type:
+To unsubscribe to a DefinedEvent, you simply type:
 
 ```c#
 EventManager.UnsubscribeToEvent("eventId", OnEvent);
