@@ -7,7 +7,7 @@ For example, when the game is over, you want to notify every enemy to stop attac
 ## Getting Started
 Just after purchasing EventManager in the Asset Store you should be prompted to download and import the Asset and then the following dialog will appear:
 
-[[https://github.com/kgazcurra/EventManagerWiki/blob/master/Import2.PNG|alt=Importing EventManager]]
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/Import3.PNG|alt=Importing EventManager]]
 
 It is important that the location of the "KennethDevelops" folder remains inside the "Assets/Plugins" folder. Otherwise, the asset may not work properly.
 
