@@ -5,19 +5,15 @@
 For example, when the game is over, you want to notify every enemy to stop attacking the player. With EventManager, you can simply **trigger the event** "OnGameOver" and **every element in the game that is subscribed** to this event (in this case, the enemies) **will be notified** and react accordingly.
 
 ## Getting Started
-Just after purchasing ProLibrary in the Asset Store you should be prompted to download and import the Asset and then the following dialog will appear:
+Just after purchasing EventManager in the Asset Store you should be prompted to download and import the Asset and then the following dialog will appear:
 
-[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/importing.PNG|alt=Importing ProLibrary]]
+[[https://github.com/kgazcurra/ProLibraryWiki/blob/master/importing.PNG|alt=Importing EventManager]]
 
-As seen above, it is no more than a single file, so as long as you import that it is ok. I recommend you to not change the location of the library for precaution.
+It is important that the location of the "KennethDevelops" folder remains inside the "Assets/Plugins" folder. Otherwise, the asset may not work properly.
 
-After the import is done, you'll see the Unity Editor loading the library and after a few seconds you'll be ready to begin using ProLibrary by just importing the namespace of the script you want to use, like this:
+After the import is done, you'll see the Unity Editor loading the asset package for a few seconds and then you'll be ready to begin using EventManager!
 
-```c#
-using KennethDevelops.ProLibrary.DataStructures;
-```
-
-Check the other pages in this wiki to see examples about how to use the library properly.
+Check the other pages in this wiki to see examples about how to use the asset properly.
 
 ## Support
 
