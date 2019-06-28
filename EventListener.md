@@ -1,7 +1,7 @@
-To start using the EventManager, first you have to **configure your events**. To do that, you can go to **KennethDevelops->EventManager Config**
+The Event Listener is a component that allows you to subscribe to an event and trigger one or more actions without the need to code.
 
-[[https://github.com/kgazcurra/EventManagerWiki/blob/master/OpenConfig.PNG|alt=Open Configuration Window]]
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/EventListener.gif|alt=Event Listener]]
 
-And then the **Inspector** will show the configuration window. Here, you will immediately see all your **configured events**.
+To use it, we can simply select a GameObject, press the "Add component" button and add the "EventListener" component. Now that we are there, we can see that it asks us to configure the [Event](https://github.com/kgazcurra/EventManagerWiki/wiki/Events) to which it will be subscribed to and the actions that it will be performing when the defined event gets triggered.
 
-[[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow.PNG|alt=Configuration Window]]
+We can 
