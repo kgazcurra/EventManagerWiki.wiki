@@ -3,7 +3,7 @@
 * Configuration
   * [Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Events)
   * [Parameters](https://github.com/kgazcurra/EventManagerWiki/wiki/Parameters)
-  * [EventListener](https://github.com/kgazcurra/EventManagerWiki/wiki/EventListener)[[https://github.com/kgazcurra/EventManagerWiki/blob/master/new.png|alt= ]]
+  * [EventListener](https://github.com/kgazcurra/EventManagerWiki/wiki/EventListener) [[https://github.com/kgazcurra/EventManagerWiki/blob/master/new.png|alt= ]]
 * Scripting
   * [Triggering Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Triggering-a-DefinedEvent)
   * [Subscribing/Unsubscribing to Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Subscribing-to-a-DefinedEvent)
