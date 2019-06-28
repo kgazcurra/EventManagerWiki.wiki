@@ -1,3 +1,7 @@
+**This section is for those who have the full version of EventManager. Lite version does not support Parameters**
+
+***
+
 To start using the EventManager, first you have to **configure your events**. To do that, you can go to **KennethDevelops->EventManager Config**
 
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/OpenConfig.PNG|alt=Open Configuration Window]]
