@@ -8,4 +8,4 @@
   * [Triggering Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Triggering-a-DefinedEvent)
   * [Subscribe/Unsubscribe](https://github.com/kgazcurra/EventManagerWiki/wiki/Subscribing-to-a-DefinedEvent)
 
-[[[https://github.com/kgazcurra/EventManagerWiki/blob/master/downloadIcon.png|alt= ]] Documentation (Pro)](https://github.com/kgazcurra/EventManagerWiki/blob/master/EventManager%20Pro%20-%20Documentation.pdf)
+[[[https://github.com/kgazcurra/EventManagerWiki/blob/master/downloadIcon.png|alt= ]] Documentation (Pro)](https://github.com/kgazcurra/EventManagerWiki/raw/master/EventManager%20Pro%20-%20Documentation.pdf)
