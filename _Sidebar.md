@@ -7,3 +7,5 @@
 * Scripting
   * [Triggering Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Triggering-a-DefinedEvent)
   * [Subscribe/Unsubscribe](https://github.com/kgazcurra/EventManagerWiki/wiki/Subscribing-to-a-DefinedEvent)
+
+  * [Download Documentation (Pro)](https://github.com/kgazcurra/EventManagerWiki/wiki/EventManager Pro - Documentation.pdf)
