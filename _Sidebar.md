@@ -4,7 +4,13 @@
   * [Config Window](https://github.com/kgazcurra/EventManagerWiki/wiki/Configuration-Window)
   * [Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Events)
   * [Parameters](https://github.com/kgazcurra/EventManagerWiki/wiki/Parameters)
-  * [EventListener](https://github.com/kgazcurra/EventManagerWiki/wiki/EventListener) [[https://github.com/kgazcurra/EventManagerWiki/blob/master/new.png|alt= ]]
+  * [EventListener](https://github.com/kgazcurra/EventManagerWiki/wiki/EventListener)
+  * [TriggerDispatcher](https://github.com/kgazcurra/EventManagerWiki/wiki/TriggerDispatcher) [[https://github.com/kgazcurra/EventManagerWiki/blob/master/new.png|alt= ]]
+    * [Conditions](https://github.com/kgazcurra/EventManagerWiki/wiki/Conditions) [[https://github.com/kgazcurra/EventManagerWiki/blob/master/new.png|alt= ]]
+    * [Filters](https://github.com/kgazcurra/EventManagerWiki/wiki/Filters) [[https://github.com/kgazcurra/EventManagerWiki/blob/master/new.png|alt= ]]
+    * [Actions](https://github.com/kgazcurra/EventManagerWiki/wiki/Actions) [[https://github.com/kgazcurra/EventManagerWiki/blob/master/new.png|alt= ]]
+
+
 * Scripting
   * [Triggering Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Triggering-a-DefinedEvent)
   * [Subscribe/Unsubscribe](https://github.com/kgazcurra/EventManagerWiki/wiki/Subscribing-to-a-DefinedEvent)
