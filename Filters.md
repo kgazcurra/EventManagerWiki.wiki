@@ -32,3 +32,14 @@ You can add as many as you want by pressing the “+String” button and then re
 then with the trash button on the far right.
 
 [[https://github.com/kgazcurra/EventManagerWiki/blob/master/TriggerDispatcher_NameFilter.PNG|alt=TriggerDispatcher Name Filter]]
+
+
+## See Also
+
+* [TriggerDispatcher](https://github.com/kgazcurra/EventManagerWiki/wiki/TriggerDispatcher)
+* [Conditions](https://github.com/kgazcurra/EventManagerWiki/wiki/Conditions)
+* [Actions](https://github.com/kgazcurra/EventManagerWiki/wiki/Actions)
+
+* [Config Window](https://github.com/kgazcurra/EventManagerWiki/wiki/Configuration-Window)
+* [Events](https://github.com/kgazcurra/EventManagerWiki/wiki/Events)
+* [Parameters](https://github.com/kgazcurra/EventManagerWiki/wiki/Parameters)
