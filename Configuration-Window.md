@@ -10,3 +10,5 @@ You can see that on the top you have a “Documentation” button, which will op
 Web Browser to show you the Online Documentation. And a “Tutorials” button that will open the
 Youtube Tutorials Playlist. And at the very right, you have a search bar that will search every
 Event that contains the string you type in that field.
+
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow_TopBar.PNG|alt=Configuration Window]]
