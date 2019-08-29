@@ -1,6 +1,6 @@
 In this tutorial, we're going to trigger the event **"MyEvent"** defined here:
 
-[[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow_Parameters.PNG|alt=Parameters]]
+[[https://github.com/kgazcurra/EventManagerWiki/blob/master/ConfigWindow.PNG|alt=Parameters]]
 
 First, we need to import the namespace:
 
